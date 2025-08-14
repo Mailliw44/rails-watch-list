@@ -1,0 +1,16 @@
+<h1>Create a new List</h1>
+
+<div class="container">
+  <%= form_with model: @list, local: true do |f| %>
+    <div class="mb-3">
+      <%= f.label :name, "name's list" %>
+      <%= f.text_area :name, class: "form-control" %>
+    </div>
+    <div>
+      <%= f.submit "add list", class: "btn btn-primary" %>
+    </div>
+  <% end %>
+  <br>
+  <%= link_to "Back to list", lists_path(@list), class: "btn btn-secondary" %>
+</div>
+<br>
